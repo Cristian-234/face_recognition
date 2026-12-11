@@ -1,0 +1,52 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Cachés y archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Configuración local de editores y sistemas operativos
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Registros y archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Modelos y resultados generados localmente
+*.onnx
+*.keras
+*.h5
+*.pkl
+*.pickle
+*.weights

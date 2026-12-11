@@ -1,0 +1,15 @@
+streamlit==1.40.2
+deepface==0.0.93
+tensorflow==2.15.1
+tf-keras==2.15.1
+numpy==1.26.4
+pandas==2.2.3
+Pillow==10.4.0
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+retina-face==0.0.17
+mtcnn==0.1.1
+mediapipe==0.10.18
+jax==0.4.23
+jaxlib==0.4.23
+scipy==1.11.4
